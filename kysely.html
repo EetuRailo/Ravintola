@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <link rel="stylesheet" href="ravintola.css">
+    <title>Lapintaika</title>
+</head>
+<body>
+
+<header class="otsikko"> 
+<h1> <a href="ravintola.html">Lapintaika</a></h1>
+</header>
+
+<main class="content">
+<h2>Asiakastyytyväisyyskysely</h2>
+<form>
+    <label for="päivä"><b>Syömispäivämäärä:</b></label><br>
+    <input type="date" id="päivä" name="päivä"><br><br>
+    <label for="sukupuoli"><b>Kuinka kauan odotit ruokaa?</b></label><br>
+    <input type="radio" id="0+" name="odotus" value="0+">
+    <label for="0+">0-15 minuuttia</label><br>
+    <input type="radio" id="15+" name="odotus" value="15+">
+    <label for="15+">15-30 minuuttia</label><br>
+    <input type="radio" id="30+" name="odotus" value="30+">
+    <label for="30+">30-60 minuuttia</label><br>
+    <input type="radio" id="60+" name="odotus" value="60+">
+    <label for="60+">Yli tunnin</label><br><br>
+    <label for="maku"><b>Palaute ruoan mausta:</b></label><br>
+    <input type="text" id="maku" name="maku" value=""><br><br>
+    <label for="näkö"><b>Palaute ruoan ulkonäöstä:</b></label><br>
+    <input type="text" id="näkö" name="näkö" value=""><br><br>
+    <label for="hinta"><b>Palaute ruoan hinnasta:</b></label><br>
+    <input type="text" id="hinta" name="hinta" value=""><br><br>
+    <label for="palvelu"><b>Palaute palvelusta:</b></label><br>
+    <input type="text" id="palvelu" name="palvelu" value=""><br><br>
+    <label for="vapaa"><b>Vapaa palaute:</b></label><br>
+    <textarea name="vapaa" rows="10" cols="50"></textarea><br><br>
+    <label for="yhteystiedot"><b>Haluatko, että otamme sinuun yhteyttä?<br>Jätä yhteystietosi tähän:</b></label><br>
+    <textarea name="vapaa" rows="5" cols="30"></textarea> <br>
+    <p>Kiitos palautteesta!</p>
+    <input type="submit" value="lähetä">
+
+
+        </form>
+</main>
+
+<footer class="tiedot">
+    <p>Ravintola Lapintaika, Ravintolakatu 2, 98765 LAPINMAA <br>Puh. (012) 345 6789 Sähköposti: varaukset@jokuposti.net aukioloajat: ma - pe, 10:30 - 15:00</p>
+</footer>
+
+</body>
+</html>

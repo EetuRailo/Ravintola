@@ -18,6 +18,11 @@ body {
     filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.707))
 }
 
+.otsikko h1 a {
+    color: white;
+    text-decoration: none;
+}
+
 .content {
     display: block;
     color: black;
@@ -42,4 +47,58 @@ body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     background-color: rgb(45, 45, 45);
     -webkit-text-stroke: 0;
+}
+
+.kysely {
+    display: inline-block;
+    position: relative;
+    bottom: 0px;
+    margin-left: 80%;
+    color: white;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    padding: 5px;
+    background-color: slategrey;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.kysely a {
+    color: white;
+}
+
+.kysely a:hover {
+    color: aqua;
+}
+
+@media (max-width: 768px) {
+    body {
+        background-color: lightblue;
+        background-image: none;
+    }
+    .tiedot {
+        position: absolute;
+        top: 0;
+        bottom: auto;
+    }
+    .otsikko {
+        margin-top: 30%;
+    }
+    .kysely {
+        display: block;
+        text-align: center;
+        width: 100%;
+        margin: 0;
+    }
+}
+
+@media (max-width: 768px) and (orientation: landscape){
+    body {
+        background-color: lightblue;
+        background-image: none;
+        
+    }
+        .otsikko {
+        margin-top: 20%;
+    }
 }
