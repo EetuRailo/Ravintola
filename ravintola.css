@@ -1,0 +1,45 @@
+body {
+height: 100%;
+background-image: url(https://i.imgur.com/pkvj1yC.jpeg);
+background-size: cover;
+}
+
+body {
+    margin: 0;
+}
+
+.otsikko h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(255, 255, 255);
+    border-radius: 12px;
+    font-size: 5cap;
+    text-align: center;
+    filter: drop-shadow(5px 5px 0px rgb(136, 136, 136));
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.707))
+}
+
+.content {
+    display: block;
+    color: black;
+    background-color: white;
+    padding: 10px;
+    padding-top: 1px;
+    margin: 10%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    -webkit-text-stroke: 0;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.402));
+}
+
+.tiedot {
+    text-align: center;
+    color: rgb(223, 223, 223);
+    display: block;
+    width: 100%;
+    padding: 3px;
+    bottom: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(45, 45, 45);
+    -webkit-text-stroke: 0;
+}
